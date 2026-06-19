@@ -1,0 +1,6 @@
+{
+  "name": "Realty Artes | BNSK",
+  "description": "Bilingual real estate firm serving the Korean-American community in Manhattan, NYC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
