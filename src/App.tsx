@@ -312,6 +312,16 @@ export default function App() {
           </div>
         </div>
       </footer>
+      
+      {/* Floating Action Button */}
+      <a 
+        href="https://auroraadv.co/?tab=wizard" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        className="fixed bottom-6 right-6 z-50 bg-brand-gold text-brand-charcoal font-bold px-6 py-4 rounded-full shadow-2xl hover:bg-brand-gold-hover hover:-translate-y-1 transition-all text-sm uppercase tracking-widest border-2 border-brand-charcoal flex items-center justify-center text-center max-w-[200px] sm:max-w-none"
+      >
+        Get this website for only $999
+      </a>
     </div>
   );
 }
